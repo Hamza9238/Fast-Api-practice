@@ -1,7 +1,7 @@
 import sys
 import requests
 
-URL = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8000/predict"
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://fast-api-practice-65370.containers.snapdeploy.app/predict"
 
 payload = {
     "sepal_length": 5.1,
